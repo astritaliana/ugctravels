@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fuera de Casa Travels · Creadora de contenido de viajes y cruceros</title>
-<meta name="description" content="Astrid Di Santi, creadora de contenido de viajes en Madrid. Vídeos de cruceros, hoteles y escapadas en familia para marcas.">
+<meta name="description" content="Astrid Di Santi, creadora de contenido de viajes en Madrid. Vídeos de cruceros, hoteles y escapadas en familia para marcas. Desde 90 € por vídeo.">
 <meta property="og:title" content="Fuera de Casa Travels · Contenido de viajes">
 <meta property="og:description" content="Cruceros y viajes en familia, contados de verdad.">
 <meta property="og:image" content="https://ugctravels.astriddisanti.com/media/presentacion.jpg">
@@ -43,7 +43,7 @@
   nav .pill{padding:10px 20px;font-size:13px}
 
   /* hero */
-  .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center;padding:88px 0 96px}
+  .hero{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:96px}
   h1{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(48px,7.2vw,104px);line-height:.95;letter-spacing:-.02em;margin:22px 0 28px}
   h1 em{color:var(--accent)}
   .lead{font-size:19px;color:var(--soft);max-width:30em;margin:0 0 36px}
@@ -131,7 +131,7 @@
   @media (max-width:980px){
     nav ul{display:none}
     .hero,.feature,.about .wrap,.head{grid-template-columns:1fr;gap:40px}
-    .hero{padding:48px 0 72px}
+    .hero{padding-top:40px;padding-bottom:64px}
     .hero-media{justify-self:center}
     .badge{left:-20px}
     .stats .wrap{grid-template-columns:repeat(2,1fr)}
@@ -164,7 +164,23 @@
   .reels.six{grid-template-columns:repeat(3,1fr)}
   @media (max-width:980px){.reels.six{grid-template-columns:repeat(2,1fr)}}
   .reels.four{grid-template-columns:repeat(2,1fr)}}
-  @media (max-width:600px){.reel{padding:14px}.reel h4{font-size:18px;margin:6px 0}.reel .k{font-size:9px}.reel .play{width:32px;height:32px;top:12px;right:12px}}
+  .prices{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .price{background:#fff;border-radius:22px;padding:30px 28px;border:1px solid var(--line)}
+  .price.main{background:var(--dark);color:#efe7dd}
+  .price.main p,.price.main li{color:#b9c7cc}
+  .price h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;margin:8px 0 4px}
+  .price .amt{font-family:"Instrument Serif",serif;font-size:52px;line-height:1;margin:14px 0 6px}
+  .price .amt small{font-size:22px}
+  .price p{color:var(--soft);font-size:14px;margin:0 0 14px}
+  .price ul{list-style:none;padding:0;margin:0;font-size:14px}
+  .price li{padding:8px 0;border-top:1px solid var(--line);color:var(--soft)}
+  .price.main li{border-color:rgba(239,231,221,.15)}
+  .fineprint{font-size:14px;color:var(--soft);margin-top:26px;max-width:46em}
+  .me{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+  .me img{width:100%;border-radius:24px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;display:block}
+  footer a{color:inherit}
+  @media (max-width:980px){.prices,.me{grid-template-columns:1fr}.me{gap:36px}}
+  @media (max-width:600px){.fit{grid-template-columns:1fr}.reel{padding:14px}.reel h4{font-size:18px;margin:6px 0}.reel .k{font-size:9px}.reel .play{width:32px;height:32px;top:12px;right:12px}}
 </style>
 </head>
 <body>
@@ -175,8 +191,8 @@
     <ul>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#trabajos">Trabajos</a></li>
-      <li><a href="#proceso">Proceso</a></li>
-      <li><a href="#marcas">Marcas</a></li>
+            <li><a href="#tarifas">Tarifas</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
     </ul>
     <a class="pill" href="#contacto">Colaborar</a>
   </div>
@@ -186,10 +202,10 @@
   <div class="reveal">
     <div class="eyebrow">Creadora de contenido de viajes · Madrid, España</div>
     <h1>Cruceros y viajes en familia, <em>contados de verdad</em>.</h1>
-    <p class="lead">Vídeos para navieras, hoteles, casas rurales y marcas de viaje, grabados en viajes reales con dos peques. Recorridos, tips y piezas listas para anuncios.</p>
+    <p class="lead">Vídeos para navieras, hoteles, casas rurales y marcas de viaje, grabados en viajes reales con mis dos peques. Desde 90&nbsp;€ por vídeo, con precio cerrado antes de salir.</p>
     <div class="cta">
       <a class="pill" href="#contacto">Pedir propuesta <span aria-hidden="true">→</span></a>
-      <a class="pill light" href="#trabajos">Ver trabajos</a>
+      <a class="pill light" href="#trabajos">Ver vídeos</a>
     </div>
   </div>
   <div class="hero-media reveal">
@@ -203,24 +219,24 @@
 <div class="stats">
   <div class="wrap">
     <div class="stat"><b>34</b><span>países visitados</span></div>
-    <div class="stat"><b>2</b><span>peques: cruceros en familia reales</span></div>
+    <div class="stat"><b>2</b><span>peques que viajan con nosotros</span></div>
     <div class="stat"><b>5–7</b><span>días de entrega</span></div>
-    <div class="stat"><b>9:16</b><span>vertical, listo para Reels, TikTok y Ads</span></div>
+    <div class="stat"><b>90&nbsp;€</b><span>precio desde, por vídeo</span></div>
   </div>
 </div>
 
 <section id="servicios">
   <div class="wrap">
     <div class="head reveal">
-      <div><div class="eyebrow"><span class="num">01</span>Servicios</div><h2>Contenido que <em>llena reservas</em></h2></div>
-      <p>Lo que la gente quiere ver antes de reservar: cómo es de verdad, cuánto cuesta y si merece la pena. Contado por una viajera, no por un anuncio.</p>
+      <div><div class="eyebrow"><span class="num">01</span>Servicios</div><h2>Lo que tu cliente <em>quiere ver</em> antes de reservar</h2></div>
+      <p>Cómo es el camarote por dentro, qué hacen los niños mientras cenas y cuánto cuesta de verdad. Lo cuento como lo vivimos, con los peques cansados incluidos.</p>
     </div>
     <div class="services reveal">
       <div class="svc">
         <div class="eyebrow">Navieras y agencias</div>
         <h3>Crucero de principio a fin</h3>
         <p>Embarque, camarote, comidas, actividades para niños y escalas, en piezas cortas.</p>
-        <ul><li>Recorrido del barco y del camarote</li><li>"Lo que incluye y lo que no"</li><li>Versiones de 15, 30 y 60 s</li></ul>
+        <ul><li>Recorrido del barco y del camarote</li><li>«Lo que incluye y lo que no»</li><li>Versiones de 15, 30 y 60 s</li></ul>
       </div>
       <div class="svc">
         <div class="eyebrow">Hoteles y casas rurales</div>
@@ -232,7 +248,7 @@
         <div class="eyebrow">Marcas de viaje</div>
         <h3>Producto en ruta</h3>
         <p>Maletas, mochilas, eSIM, seguros: tu producto usado en un viaje de verdad.</p>
-        <ul><li>"Qué llevo en la maleta"</li><li>Tips con tu producto</li><li>Apto para anuncios</li></ul>
+        <ul><li>«Qué llevo en la maleta»</li><li>Tips con tu producto</li><li>Apto para anuncios</li></ul>
       </div>
     </div>
   </div>
@@ -242,7 +258,7 @@
   <div class="wrap">
     <div class="head reveal">
       <div><div class="eyebrow"><span class="num">02</span>Trabajos</div><h2>Viajes <em>reales</em></h2></div>
-      <p>Dos navieras en un mes (Carnival y MSC), islas privadas, ciudades y guías. Todo grabado viajando en familia.</p>
+      <p>Dos navieras en un mes (Carnival y MSC), una isla privada en Bahamas, ciudades y guías. Todo grabado por nosotros, viajando en familia.</p>
     </div>
     <div class="reels six reveal">
       <a class="reel" style="--g:url(media/ig/Dgh0moBi8Al.webp) center/cover no-repeat, linear-gradient(160deg,#2a8c9a,#0d2633)" href="https://www.instagram.com/reel/Dgh0moBi8Al/" target="_blank" rel="noopener">
@@ -269,9 +285,58 @@
     </div>
     <div class="fit reveal">
       <div><span class="eyebrow">01</span><h4>Navieras</h4><p>Cruceros por el Mediterráneo, Canarias y el Caribe, contados en familia.</p></div>
-      <div><span class="eyebrow">02</span><h4>Hoteles y resorts</h4><p>Room tours y experiencias que convierten en reservas directas.</p></div>
+      <div><span class="eyebrow">02</span><h4>Hoteles y resorts</h4><p>Room tours y planes en familia para tu web, tus redes y tus anuncios.</p></div>
       <div><span class="eyebrow">03</span><h4>Casas rurales y posadas</h4><p>Escapadas de fin de semana con encanto, cerca de Madrid y en toda España.</p></div>
       <div><span class="eyebrow">04</span><h4>Marcas de viaje</h4><p>Maletas, mochilas, eSIM, seguros, agencias y experiencias.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tarifas">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow"><span class="num">04</span>Tarifas</div><h2>Precios claros, <em>antes de viajar</em></h2></div>
+      <p>En la propuesta te paso el precio cerrado con todo lo que incluye. Si tu presupuesto es otro, dímelo y lo ajustamos al formato.</p>
+    </div>
+    <div class="prices reveal">
+      <div class="price">
+        <div class="eyebrow">Para probar</div>
+        <h3>Un vídeo</h3>
+        <div class="amt">90–120<small>&nbsp;€</small></div>
+        <p>Según duración y número de escenas.</p>
+        <ul><li>Guion aprobado antes de viajar</li><li>Una ronda de cambios</li><li>Entrega en 5–7 días tras el viaje</li></ul>
+      </div>
+      <div class="price main">
+        <div class="eyebrow" style="color:#f2a68c">Mejor precio por vídeo</div>
+        <h3>Pack de 3 vídeos</h3>
+        <div class="amt">250–300<small>&nbsp;€</small></div>
+        <p>Por ejemplo: recorrido, un día con niños y «lo que incluye y lo que no».</p>
+        <ul><li>Tres enfoques del mismo viaje</li><li>Una ronda de cambios por vídeo</li><li>Fechas de entrega en la propuesta</li></ul>
+      </div>
+      <div class="price">
+        <div class="eyebrow">Extras</div>
+        <h3>Anuncios y material</h3>
+        <div class="amt" style="font-size:40px">+40&nbsp;% · +30&nbsp;%</div>
+        <p>+40&nbsp;% si el vídeo se usa en anuncios de pago. +30&nbsp;% por el material en bruto sin editar.</p>
+        <ul><li>Uso orgánico en tus redes incluido</li><li>Publicación en mis cuentas: se cotiza aparte</li></ul>
+      </div>
+    </div>
+    <p class="fineprint reveal">En colaboraciones con estancia o crucero, el viaje lo pone la marca y lo tenemos en cuenta en el precio de la propuesta. Antes de salir dejamos por escrito qué se entrega, cuándo y dónde se puede usar.</p>
+  </div>
+</section>
+
+<section id="sobre-mi" class="about" style="background:#fff">
+  <div class="wrap me">
+    <img src="media/astrid-retrato.jpg" alt="Astrid Di Santi, creadora de contenido de viajes" loading="lazy">
+    <div class="reveal">
+      <div class="eyebrow"><span class="num">05</span>Sobre mí</div>
+      <p class="quote">Soy Astrid. He visitado 34 países, pero los mejores viajes los estoy haciendo <em>ahora, con mis hijos</em>.</p>
+      <p>Vivo en Madrid y viajo en familia: cruceros, escapadas de fin de semana y alguna ciudad nueva cada vez que podemos. Grabo lo que de verdad le preocupa a una familia antes de reservar: si los niños se lo van a pasar bien, qué incluye el precio y si merece la pena.</p>
+      <p>También creo contenido de maternidad y hogar en <a href="https://ugc.astriddisanti.com/">mi portafolio UGC</a>.</p>
+      <div class="cta" style="margin-top:22px">
+        <a class="pill light" href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels ↗</a>
+        <a class="pill light" href="https://www.instagram.com/astriddisanti/" target="_blank" rel="noopener">@astriddisanti ↗</a>
+      </div>
     </div>
   </div>
 </section>
@@ -279,7 +344,7 @@
 <section id="proceso">
   <div class="wrap">
     <div class="head reveal">
-      <div><div class="eyebrow"><span class="num">04</span>Proceso</div><h2>Fácil para tu equipo, <em>de principio a fin</em></h2></div>
+      <div><div class="eyebrow"><span class="num">06</span>Proceso</div><h2>Fácil para tu equipo, <em>de principio a fin</em></h2></div>
       <p>Fechas cerradas, guion aprobado antes del viaje y una ronda de cambios incluida.</p>
     </div>
     <div class="steps reveal">
@@ -295,14 +360,14 @@
   <div class="wrap reveal">
     <div class="eyebrow">Colaboraciones de viajes</div>
     <h2>Hablemos de <em class="serif" style="color:var(--accent)">tu destino</em></h2>
-    <p>Cuéntame qué quieres mostrar y te preparo una propuesta a medida en 48 horas.</p>
+    <p>Cuéntame qué destino, barco o alojamiento quieres mostrar y en 48 horas te respondo con una idea de guion y el precio cerrado.</p>
     <a class="pill" href="mailto:viajes@astriddisanti.com?subject=Colaboraci%C3%B3n%20de%20viajes">Escribirme <span aria-hidden="true">→</span></a><br>
     <a class="mail" href="mailto:viajes@astriddisanti.com">viajes@astriddisanti.com</a>
   </div>
 </section>
 
 <footer>
-  <div class="wrap"><span>© 2026 Astrid Di Santi · Fuera de Casa Travels</span><span>Instagram <a href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels</a> · <a href="https://youtu.be/RJhTqRlz7Ws" target="_blank" rel="noopener">YouTube</a> · <a href="https://ugc.astriddisanti.com">Contenido de familia</a></span></div>
+  <div class="wrap"><span>© 2026 Astrid Di Santi · Fuera de Casa Travels · <a href="legal.html">Aviso legal y privacidad</a></span><span>Instagram <a href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels</a> y <a href="https://www.instagram.com/astriddisanti/" target="_blank" rel="noopener">@astriddisanti</a> · <a href="https://youtu.be/RJhTqRlz7Ws" target="_blank" rel="noopener">YouTube</a> · <a href="https://ugc.astriddisanti.com">Contenido de familia</a></span></div>
 </footer>
 
 <script>
