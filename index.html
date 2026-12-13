@@ -180,7 +180,24 @@
   .me img{width:100%;border-radius:24px;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;display:block}
   footer a{color:inherit}
   @media (max-width:980px){.prices,.me{grid-template-columns:1fr}.me{gap:36px}}
-  @media (max-width:600px){.fit{grid-template-columns:1fr}.reel{padding:14px}.reel h4{font-size:18px;margin:6px 0}.reel .k{font-size:9px}.reel .play{width:32px;height:32px;top:12px;right:12px}}
+  .yt{background:var(--bg)}
+  .ytstats{display:flex;flex-wrap:wrap;gap:10px 34px;margin:-24px 0 40px;font-size:14px;color:var(--soft)}
+  .ytstats b{font-family:"Instrument Serif",serif;font-weight:400;font-size:30px;color:var(--ink);margin-right:6px}
+  .vids{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .vid{text-decoration:none;color:inherit;display:block}
+  .vid .th{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0d2633}
+  .vid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .vid:hover img{transform:scale(1.04)}
+  .vid .dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.78);color:#fff;font-size:12px;font-weight:500;padding:2px 7px;border-radius:5px}
+  .vid .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:14px 0 4px}
+  .vid h4{font-family:"Instrument Serif",serif;font-weight:400;font-size:22px;line-height:1.15;margin:0}
+  .ytoffer{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:64px;padding-top:40px;border-top:1px solid var(--ink)}
+  .ytoffer h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:34px;line-height:1.1;margin:8px 0 12px}
+  .ytoffer p{color:var(--soft);margin:0 0 20px}
+  .ytoffer ul{list-style:none;padding:0;margin:0;font-size:15px}
+  .ytoffer li{padding:11px 0;border-top:1px solid var(--line)}
+  @media (max-width:980px){.vids{grid-template-columns:1fr 1fr}.ytoffer{grid-template-columns:1fr;gap:24px}}
+  @media (max-width:600px){.vids{grid-template-columns:1fr}.ytstats{margin-top:-16px}.fit{grid-template-columns:1fr}.reel{padding:14px}.reel h4{font-size:18px;margin:6px 0}.reel .k{font-size:9px}.reel .play{width:32px;height:32px;top:12px;right:12px}}
 </style>
 </head>
 <body>
@@ -191,6 +208,7 @@
     <ul>
       <li><a href="#servicios">Servicios</a></li>
       <li><a href="#trabajos">Trabajos</a></li>
+      <li><a href="#youtube">YouTube</a></li>
             <li><a href="#tarifas">Presupuesto</a></li>
       <li><a href="#sobre-mi">Sobre mí</a></li>
     </ul>
@@ -202,7 +220,7 @@
   <div class="reveal">
     <div class="eyebrow">Creadora de contenido de viajes · Madrid, España</div>
     <h1>Cruceros y viajes en familia, <em>contados de verdad</em>.</h1>
-    <p class="lead">Vídeos para navieras, hoteles, casas rurales y marcas de viaje, grabados en viajes reales con mis dos peques. Propuesta con precio cerrado en 48 horas, antes de salir.</p>
+    <p class="lead">Vídeos para navieras, hoteles, casas rurales y marcas de viaje, grabados en viajes reales con mis dos peques, para Instagram y para YouTube. Propuesta con precio cerrado en 48 horas, antes de salir.</p>
     <div class="cta">
       <a class="pill" href="#contacto">Pedir propuesta <span aria-hidden="true">→</span></a>
       <a class="pill light" href="#trabajos">Ver vídeos</a>
@@ -220,7 +238,7 @@
   <div class="wrap">
     <div class="stat"><b>34</b><span>países visitados</span></div>
     <div class="stat"><b>2</b><span>peques que viajan con nosotros</span></div>
-    <div class="stat"><b>5–7</b><span>días de entrega</span></div>
+    <div class="stat"><b>1.230</b><span>suscriptores en YouTube</span></div>
     <div class="stat"><b>48&nbsp;h</b><span>para recibir tu propuesta</span></div>
   </div>
 </div>
@@ -277,10 +295,42 @@
   </div>
 </section>
 
+<section id="youtube" class="yt">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow"><span class="num">03</span>YouTube</div><h2>Y en YouTube, <em>el viaje entero</em></h2></div>
+      <p>En un reel cabe un minuto. En nuestro canal, Casa Fuera de Casa, contamos el viaje completo: cómo llegamos, dónde dormimos, qué comimos y si mereció la pena. Lo empezamos en 2015, el año que llegamos a Madrid.</p>
+    </div>
+    <div class="ytstats reveal"><span><b>1.230</b>suscriptores</span><span><b>494</b>vídeos publicados</span><span><b>291.000+</b>visualizaciones</span></div>
+    <div class="vids reveal">
+      <a class="vid" href="https://www.youtube.com/watch?v=2jZS_H_3bO8" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/2jZS_H_3bO8/hqdefault.jpg" alt="Miniatura del vídeo «Un mes en el norte de España: aniversario, crucero y Oporto»" loading="lazy"><span class="dur">16:24</span></div><div class="k">Crucero · Oporto · 2026</div><h4>Un mes en el norte de España: aniversario, crucero y Oporto</h4></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=y_HVhKvunmY" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/y_HVhKvunmY/hqdefault.jpg" alt="Miniatura del vídeo «Sola con mi hijo en Italia por Navidad y Año Nuevo»" loading="lazy"><span class="dur">24:45</span></div><div class="k">Viajar con niños · 2026</div><h4>Sola con mi hijo en Italia por Navidad y Año Nuevo</h4></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=PXvGYM9Da9c" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/PXvGYM9Da9c/hqdefault.jpg" alt="Miniatura del vídeo «Tour por un barco de Royal Caribbean en el Mediterráneo»" loading="lazy"><span class="dur">35:52</span></div><div class="k">Naviera · Royal Caribbean · 2016</div><h4>Tour por un barco de Royal Caribbean en el Mediterráneo</h4></a>
+      <a class="vid" href="https://www.youtube.com/watch?v=qEipTUDUpAE" target="_blank" rel="noopener"><div class="th"><img src="https://i.ytimg.com/vi/qEipTUDUpAE/hqdefault.jpg" alt="Miniatura del vídeo «Un día en Toledo: qué hacer y qué ver»" loading="lazy"><span class="dur">6:43</span></div><div class="k">Escapada · Toledo · 2017</div><h4>Un día en Toledo: qué hacer y qué ver</h4></a>
+    </div>
+    <div class="ytoffer reveal">
+      <div>
+        <div class="eyebrow">Nuevo formato para marcas</div>
+        <h3>Un vídeo largo en nuestro canal, más los cortes para Instagram</h3>
+        <p>Si tu destino, barco o alojamiento necesita más de un minuto para lucirse, lo contamos en un vídeo de YouTube de 10 a 25 minutos y, del mismo viaje, sacamos los vídeos cortos para tus redes.</p>
+        <a class="pill light" href="https://www.youtube.com/@CasaFueraDeCasa" target="_blank" rel="noopener">Ver el canal ↗</a>
+      </div>
+      <ul>
+        <li>Vídeo de 10–25 minutos publicado en Casa Fuera de Casa</li>
+        <li>Tu marca en el título o en un capítulo propio, según lo acordado</li>
+        <li>Enlace a tu web en la descripción y en el comentario fijado</li>
+        <li>Con el aviso de colaboración pagada que exige YouTube: tu marca, a la vista y sin trucos</li>
+        <li>Cortes verticales del mismo viaje para Reels y TikTok</li>
+        <li>Los vídeos de YouTube se quedan publicados y se siguen viendo con los años</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="marcas" class="about">
   <div class="wrap" style="display:block">
     <div class="head reveal">
-      <div><div class="eyebrow"><span class="num">03</span>Para quién</div><h2>Marcas que <em>viajan conmigo</em></h2></div>
+      <div><div class="eyebrow"><span class="num">04</span>Para quién</div><h2>Marcas que <em>viajan conmigo</em></h2></div>
       <p>Mi público son familias y parejas hispanohablantes que planean su próximo viaje y quieren saber, antes de reservar, cómo es de verdad y cuánto cuesta.</p>
     </div>
     <div class="fit reveal">
@@ -295,7 +345,7 @@
 <section id="tarifas" >
   <div class="wrap">
     <div class="head reveal">
-      <div><div class="eyebrow"><span class="num">04</span>Presupuesto</div><h2>Cada marca, <em>su propuesta</em></h2></div>
+      <div><div class="eyebrow"><span class="num">05</span>Presupuesto</div><h2>Cada marca, <em>su propuesta</em></h2></div>
       <p>No trabajo con una tarifa única porque cada campaña es distinta. Cuéntame tu producto, cuántos vídeos necesitas y dónde los vas a usar, y en 48 horas te mando una propuesta con el precio cerrado antes de viajar.</p>
     </div>
     <div class="prices reveal">
@@ -312,7 +362,7 @@
       <div class="price">
         <div class="eyebrow">Lo que cambia el precio</div>
         <h3>Según el uso</h3>
-        <ul><li>Número de vídeos y escenas</li><li>Uso en anuncios de pago</li><li>Material en bruto sin editar</li><li>Publicación en mis cuentas</li></ul>
+        <ul><li>Número de vídeos y escenas</li><li>Uso en anuncios de pago</li><li>Material en bruto sin editar</li><li>Publicación en mis cuentas o vídeo largo en YouTube</li></ul>
       </div>
     </div>
   </div>
@@ -322,13 +372,14 @@
   <div class="wrap me">
     <img src="media/astrid-retrato.jpg" alt="Astrid Di Santi, creadora de contenido de viajes" loading="lazy">
     <div class="reveal">
-      <div class="eyebrow"><span class="num">05</span>Sobre mí</div>
+      <div class="eyebrow"><span class="num">06</span>Sobre mí</div>
       <p class="quote">Soy Astrid. He visitado 34 países, pero los mejores viajes los estoy haciendo <em>ahora, con mis hijos</em>.</p>
-      <p>Vivo en Madrid y viajo en familia: cruceros, escapadas de fin de semana y alguna ciudad nueva cada vez que podemos. Grabo lo que de verdad le preocupa a una familia antes de reservar: si los niños se lo van a pasar bien, qué incluye el precio y si merece la pena.</p>
+      <p>Vivo en Madrid y viajo en familia: cruceros, escapadas de fin de semana y alguna ciudad nueva cada vez que podemos. Lo contamos en Instagram y, con más calma, en YouTube. Grabo lo que de verdad le preocupa a una familia antes de reservar: si los niños se lo van a pasar bien, qué incluye el precio y si merece la pena.</p>
       <p>También creo contenido de maternidad y hogar en <a href="https://ugc.astriddisanti.com/">mi portafolio UGC</a>.</p>
       <div class="cta" style="margin-top:22px">
         <a class="pill light" href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels ↗</a>
         <a class="pill light" href="https://www.instagram.com/astriddisanti/" target="_blank" rel="noopener">@astriddisanti ↗</a>
+        <a class="pill light" href="https://www.youtube.com/@CasaFueraDeCasa" target="_blank" rel="noopener">YouTube ↗</a>
       </div>
     </div>
   </div>
@@ -337,7 +388,7 @@
 <section id="proceso">
   <div class="wrap">
     <div class="head reveal">
-      <div><div class="eyebrow"><span class="num">06</span>Proceso</div><h2>Fácil para tu equipo, <em>de principio a fin</em></h2></div>
+      <div><div class="eyebrow"><span class="num">07</span>Proceso</div><h2>Fácil para tu equipo, <em>de principio a fin</em></h2></div>
       <p>Fechas cerradas, guion aprobado antes del viaje y una ronda de cambios incluida.</p>
     </div>
     <div class="steps reveal">
@@ -360,7 +411,7 @@
 </section>
 
 <footer>
-  <div class="wrap"><span>© 2026 Astrid Di Santi · Fuera de Casa Travels · <a href="legal.html">Aviso legal y privacidad</a></span><span>Instagram <a href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels</a> y <a href="https://www.instagram.com/astriddisanti/" target="_blank" rel="noopener">@astriddisanti</a> · <a href="https://youtu.be/RJhTqRlz7Ws" target="_blank" rel="noopener">YouTube</a> · <a href="https://ugc.astriddisanti.com">Contenido de familia</a></span></div>
+  <div class="wrap"><span>© 2026 Astrid Di Santi · Fuera de Casa Travels · <a href="legal.html">Aviso legal y privacidad</a></span><span>Instagram <a href="https://www.instagram.com/fueradecasatravels/" target="_blank" rel="noopener">@fueradecasatravels</a> y <a href="https://www.instagram.com/astriddisanti/" target="_blank" rel="noopener">@astriddisanti</a> · YouTube <a href="https://www.youtube.com/@CasaFueraDeCasa" target="_blank" rel="noopener">Casa Fuera de Casa</a> · <a href="https://ugc.astriddisanti.com">Contenido de familia</a></span></div>
 </footer>
 
 <script>
